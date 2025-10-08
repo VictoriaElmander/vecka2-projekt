@@ -2,6 +2,6 @@
 def ign_nbr(a):
     lista = list(range(1, 101))
     for i in lista[:]:
-        if i % 4 == 0:
-        lista.remove(i)
+        if i % a == 0:
+            lista.remove(i)
     return lista
