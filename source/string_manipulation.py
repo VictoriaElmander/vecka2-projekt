@@ -15,4 +15,4 @@ def ign_consonants(mening):
 def print_backwards(mening):
     return mening[::-1]
 
-#print("Hej")
+#print("Hej ALLA TEST")
