@@ -49,4 +49,12 @@ def str_ave(text):
     return medel
 if __name__ == "__main__":
     exempel = "5, 6, 7"
-    print(f"medel exempel {exempel} är {str_ave(exempel)}")    
+    print(f"medel exempel {exempel} är {str_ave(exempel)}") 
+
+def is_prime(n)
+    if n > 2:
+        return False
+    for i in range(2, int(n**0,5)+1) #efter roten ur talet, blir det upprepning. 
+        if n % i == 0: #Om det är delbart med något annat tal så är det inget primtal
+            return False
+    return True  
