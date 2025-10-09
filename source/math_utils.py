@@ -22,3 +22,17 @@ def sum_str_of_nbrs(text):
 if __name__ == "__main__":
     exempel = "5, 6, 7"
     print(f"summan exempel {exempel} är {sum_str_of_nbrs(exempel)}")
+
+def str_max(text):
+    lista = text.split(",")
+    lista = [int(s.strip()) for s in lista]
+    return max(lista)
+
+if __name__ == "__main__":
+    exempel = "5, 6, 7"
+    print(f"max exempel {exempel} är {str_max(exempel)}")
+
+def str_min(text):
+    lista = text.split(",")
+    lista = [int(s.strip()) for s in lista]
+    return min(lista)
