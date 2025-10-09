@@ -61,4 +61,17 @@ def is_prime(n):
 
 if __name__ == "__main__":
     exempel = 7
-    print(f"printtal {exempel} är {is_prime(exempel)}") 
+    print(f"primtal {exempel} är {is_prime(exempel)}") 
+
+def count_vowels(text):
+    vowels = "aeiouyåäöAEIOUYÅÄÖ"
+    counter = 0
+    for letter in text:
+        if letter in vowels:
+            counter += 1
+    return counter
+
+if __name__ == "__main__":
+    exempel = "Hej jag äter Ääpple"
+    print(f"antal vokaler i '{exempel}' är {count_vowels(exempel)}") 
+
