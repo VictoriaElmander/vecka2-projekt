@@ -36,3 +36,17 @@ def str_min(text):
     lista = text.split(",")
     lista = [int(s.strip()) for s in lista]
     return min(lista)
+
+def str_ave(text):
+    lista = text.split(",")
+    lista = [int(s.strip()) for s in lista]
+    summa = 0
+    counter = 0 #len(lista) fungerar också
+    for i, value in enumerate(lista):
+        summa += value
+        counter += 1
+    medel = summa/counter
+    return medel
+if __name__ == "__main__":
+    exempel = "5, 6, 7"
+    print(f"medel exempel {exempel} är {str_ave(exempel)}")    
